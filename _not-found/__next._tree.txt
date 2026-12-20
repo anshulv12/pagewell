@@ -1,4 +1,4 @@
-:HL["/pagewell/_next/static/chunks/372bmtzcuwxdq.css","style"]
+:HL["/pagewell/_next/static/chunks/3erq4eyj2llyq.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"dS_6UFlUqKZhmw6z8qsdJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"AKj2H5YzIwpmliYP6L7Pa","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
