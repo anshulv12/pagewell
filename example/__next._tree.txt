@@ -1,5 +1,5 @@
-:HL["/pagewell/_next/static/chunks/216-r_atl2v4p.css","style"]
+:HL["/pagewell/_next/static/chunks/1_qhvmj0ns7o3.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"example","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"(site)","h":96,"c":"$Q2"}]]
-0:{"b":"gVx1S95NrhmJ2SqIDQOUM","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"1hAmIWf3AaTNe_eXdlt9e","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
